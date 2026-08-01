@@ -1,0 +1,4 @@
+interface:
+  display_name: "xichafont"
+  short_description: "White handwritten typography assets"
+  default_prompt: "Use $xichafont to generate a white-background handwritten typography image for this text: 新朋友"
